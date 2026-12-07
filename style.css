@@ -1,0 +1,40 @@
+body {
+    font-family: Roboto;
+    margin: 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    color: #F9FAF8;
+    margin: 24px 240px;
+}
+
+.links {
+    font-size: 18px;
+    font-weight: 400;
+    color: #E5E7EB;
+    display: flex;
+    margin: 24px 240px;
+    gap: 24px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+    justify-content: space-between;
+}
+
+.header, .hero, .footer {
+    display: flex;
+    background-color: #1F2937;
+}

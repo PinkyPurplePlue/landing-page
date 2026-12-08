@@ -1,5 +1,5 @@
 body {
-    font-family: Roboto;
+    font-family: 'Roboto';
     margin: 0;
 }
 
@@ -41,19 +41,19 @@ ul {
 
 .hero-left {
     flex-direction: column;
+    width: 470px;
 }
 
 .main-text {
     font-size: 48px;
     color: #F9FAF8;
-    margin: 120px 0 0 240px;
     font-weight: 900;
 }
 
 .secondary-text {
     font-size: 18px;
     color: #E5E7EB;
-    margin: 0 0 0 240px;
+    padding-bottom: 18px;
 }
 
 .sign-up {
@@ -61,8 +61,26 @@ ul {
     font-size: 18px;
     color: #E5E7EB;
     font-weight: 900;
-    margin: 0 0 0 240px;
     padding: 8px 32px;
     border-radius: 8px;
     border: none;
+}
+
+.placeholder {
+    display: flex;
+    background-color: #6d747d;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    color: #E5E7EB;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.hero   {
+    padding-left: 240px;
+    padding-bottom: 150px;
+    padding-top: 120px;
+    padding-right: 240px;
+    gap: 48px;
 }

@@ -34,7 +34,7 @@ ul {
     justify-content: space-between;
 }
 
-.header, .hero, .hero-left .footer {
+.header, .hero, .hero-left, .footer {
     display: flex;
     background-color: #1F2937;
 }
@@ -143,4 +143,51 @@ ul {
     color: #1F2937;
     align-self: flex-end;
     padding-right: 32px;
+}
+
+.CTA-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 240px;
+}
+
+.modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3882F6;
+    border-radius: 8px;
+    width: 1950px;
+    height: 160px;
+    gap: 160px;
+}
+
+.cta-main {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.cta-secondary {
+    font-size: 20px;
+    color: #d2dff8;
+}
+
+.cta-sign-up {
+    background-color: #3882F6;
+    font-size: 18px;
+    color: #E5E7EB;
+    font-weight: 900;
+    padding: 8px 32px;
+    border-radius: 8px;
+    border: 2px solid #E5E7EB;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #E5E7EB;
 }

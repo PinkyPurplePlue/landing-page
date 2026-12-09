@@ -84,3 +84,40 @@ ul {
     padding-right: 240px;
     gap: 48px;
 }
+
+.info-heading {
+    display: flex;
+    justify-content: center;
+    padding: 48px;
+}
+
+.info-heading-text {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.boxes {
+    width: 175px;
+    height: 175px;
+    border: 4px solid #3882F6;
+    border-radius: 16px;
+    margin-bottom: 8px;
+}
+
+.info-items {
+    display: flex;
+    justify-content: center;
+    gap: 64px;
+    padding-bottom: 150px;
+}
+
+.items {
+    width: 180px;
+}
+
+.text {
+    text-align: center;
+    color: #6d747d;
+    font-size: 20px;
+}

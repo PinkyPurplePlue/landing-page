@@ -64,6 +64,7 @@ ul {
     padding: 8px 32px;
     border-radius: 8px;
     border: none;
+    cursor: pointer;
 }
 
 .placeholder {
@@ -182,6 +183,7 @@ ul {
     padding: 8px 32px;
     border-radius: 8px;
     border: 2px solid #E5E7EB;
+    cursor: pointer;
 }
 
 .footer {
